@@ -1175,7 +1175,8 @@ z-index:1;
 @media(max-width:1200px){
 
     .hero h1{
-        font-size:5rem;
+        font-size:2.8rem;
+        line-height:1.1;
     }
 
     .why-right{
@@ -1200,9 +1201,32 @@ z-index:1;
     .cta-content{
 
         grid-template-columns:1fr;
-        gap:60px;
+        display:grid;
+        gap:40px;
+        text-align:center;
+
+    padding-top:120px;
 
     }
+
+.hero-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+.hero-image{
+
+    width:100%;
+
+    max-width:350px;
+
+    margin:auto;
+
+}
 
     .hero{
 
@@ -1362,7 +1386,7 @@ nav a:hover{
     .about-content h2,
     .why-left h2,
     .cta-left h2{
-        font-size:2.4rem;
+        font-size:2.3rem;
     }
 
     .why-left{
@@ -1417,7 +1441,7 @@ nav a:hover{
 @media(max-width:576px){
 
     .hero h1{
-        font-size:2.5rem;
+        font-size:2.2rem;
     }
 
     .hero-tagline{
@@ -1451,4 +1475,27 @@ nav a:hover{
 .process-section,
 .projects-section{
     border-top:1px solid rgba(212,175,55,.05);
+}
+
+.about-section{
+
+    grid-template-columns:1fr;
+
+}
+@media(max-width:768px){
+
+body{
+
+overflow-x:hidden;
+
+}
+
+section{
+
+padding-left:5%;
+
+padding-right:5%;
+
+}
+
 }
