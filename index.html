@@ -56,12 +56,12 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 </button>
 
         <a
-                href="mailto:amstardnexussystems@gmail.com?subject=Project Inquiry"
-                class="footer-btn">
+href="#contact"
+class="contact-btn">
 
-                Get in Touch
+Get In Touch
 
-            </a>
+</a>
 
     </header>
 
@@ -149,7 +149,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     </div>
 
 </div>
-s
+
         </div>
 
         <div class="hero-visual">
@@ -818,30 +818,21 @@ s
 </footer>
 <script>
 
-const menuToggle =
-document.querySelector(".menu-toggle");
+document.addEventListener(
+"DOMContentLoaded",
+function(){
 
-const nav =
-document.querySelector("nav");
+    const menuToggle =
+    document.querySelector(".menu-toggle");
 
-const links =
-document.querySelectorAll("nav a");
+    const nav =
+    document.querySelector("nav");
 
-menuToggle.addEventListener(
-"click",
-() => {
-
-    nav.classList.toggle("active");
-
-});
-
-links.forEach(link => {
-
-    link.addEventListener(
+    menuToggle.addEventListener(
     "click",
-    () => {
+    function(){
 
-        nav.classList.remove("active");
+        nav.classList.toggle("active");
 
     });
 
