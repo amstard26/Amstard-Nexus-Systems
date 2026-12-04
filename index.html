@@ -49,10 +49,19 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
+        <button class="menu-toggle">
 
-        <a href="#contact" class="contact-btn">
-            Let's Talk
-        </a>
+    <i class="fas fa-bars"></i>
+
+</button>
+
+        <a
+                href="mailto:amstardnexussystems@gmail.com?subject=Project Inquiry"
+                class="footer-btn">
+
+                Get in Touch
+
+            </a>
 
     </header>
 
@@ -807,6 +816,38 @@ s
     </div>
 
 </footer>
+<script>
+
+const menuToggle =
+document.querySelector(".menu-toggle");
+
+const nav =
+document.querySelector("nav");
+
+const links =
+document.querySelectorAll("nav a");
+
+menuToggle.addEventListener(
+"click",
+() => {
+
+    nav.classList.toggle("active");
+
+});
+
+links.forEach(link => {
+
+    link.addEventListener(
+    "click",
+    () => {
+
+        nav.classList.remove("active");
+
+    });
+
+});
+
+</script>
 
 </body>
 </html>
