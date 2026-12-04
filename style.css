@@ -1243,7 +1243,7 @@ z-index:1;
 }
 
 /* ==========================
-   MOBILE NAVIGATION
+   MOBILE NAVIGATION & LAYOUT
 ========================== */
 
 .menu-toggle{
@@ -1251,9 +1251,18 @@ z-index:1;
     background:none;
     border:none;
     color:#fff;
-    font-size:2rem;
+    font-size:1.8rem;
     cursor:pointer;
     z-index:2000;
+}
+
+nav a{
+    transition:.3s ease;
+}
+
+nav a:hover{
+    color:var(--gold);
+    padding-left:5px;
 }
 
 @media (max-width:768px){
@@ -1293,7 +1302,7 @@ z-index:1;
         display:flex;
         flex-direction:column;
         align-items:center;
-        gap:20px;
+        gap:15px;
         padding:25px;
     }
 
@@ -1307,239 +1316,132 @@ z-index:1;
         padding:12px;
     }
 
-}
-
     .hero{
-
         text-align:center;
-
         min-height:auto;
-
-        padding-top:180px;
-
+        padding-top:140px;
+        gap:40px;
     }
 
     .hero h1{
-
         font-size:3.2rem;
         line-height:1.1;
-
     }
 
     .hero-tagline{
-
         font-size:1.2rem;
-
     }
 
     .hero-buttons{
-
         flex-direction:column;
-
         align-items:center;
-
         width:100%;
-
     }
 
     .hero-gold-btn,
     .hero-outline-btn{
-
         width:100%;
         max-width:320px;
-
         text-align:center;
-
     }
 
     .hero-features{
-
         flex-direction:column;
-
-        align-items:flex-start;
-
+        align-items:center;
         gap:20px;
-
     }
 
     .feature-item{
-
-        width:100%;
-
+        justify-content:center;
     }
 
     .section-header h2{
-
         font-size:2.4rem;
+    }
 
+    .about-content h2,
+    .why-left h2,
+    .cta-left h2{
+        font-size:2.4rem;
     }
 
     .why-left{
-
         text-align:center;
-
-    }
-
-    .why-left h2{
-
-        font-size:2.5rem;
-
     }
 
     .why-right{
-
         grid-template-columns:1fr 1fr;
-
         gap:25px;
-
     }
 
-    .services-grid{
-
+    .services-grid,
+    .projects-grid,
+    .process-grid{
         grid-template-columns:1fr;
-
     }
 
     .tech-grid{
-
         grid-template-columns:1fr 1fr;
-
-    }
-
-    .projects-grid{
-
-        grid-template-columns:1fr;
-
-    }
-
-    .process-grid{
-
-        grid-template-columns:1fr;
-
     }
 
     .cta-content{
-
+        padding:36px 24px;
         text-align:center;
-
     }
 
     .cta-right{
-
         justify-content:center;
-
     }
 
     .footer-grid{
-
         grid-template-columns:1fr;
-
         text-align:center;
-
+        gap:40px;
     }
 
     .footer-brand{
-
         flex-direction:column;
-
         text-align:center;
-
     }
 
     .social-links{
-
         justify-content:center;
-
     }
 
-
+}
 
 /* =======================================================
-    SMALL PHONES
+   SMALL PHONES
 ======================================================= */
 
 @media(max-width:576px){
 
     .hero h1{
-
         font-size:2.5rem;
-
     }
 
     .hero-tagline{
-
         font-size:1rem;
-
     }
 
-    .section-header h2{
-
-        font-size:2rem;
-
-    }
-
-    .why-left h2{
-
-        font-size:2rem;
-
-    }
-
+    .section-header h2,
+    .why-left h2,
     .cta-left h2{
-
         font-size:2rem;
-
     }
 
-    .tech-grid{
-
-        grid-template-columns:1fr;
-
-    }
-
+    .tech-grid,
     .why-right{
-
         grid-template-columns:1fr;
-
     }
 
     .project-image-grid{
-
         grid-auto-rows:70px;
-
     }
 
     .footer-logo{
-
         width:80px;
-
     }
-
-}
-
-.why-section::after,
-.tech-section::after,
-.process-section::after,
-.projects-section::after{
-
-content:"";
-
-position:absolute;
-
-width:500px;
-height:500px;
-
-border-radius:50%;
-
-background:
-radial-gradient(
-circle,
-rgba(212,175,55,.08),
-transparent 70%
-);
-
-filter:blur(40px);
-
-z-index:0;
 
 }
 
@@ -1548,38 +1450,5 @@ z-index:0;
 .tech-section,
 .process-section,
 .projects-section{
-
-border-top:
-1px solid rgba(212,175,55,.05);
-
-}
-
-.menu-toggle{
-
-    display:none;
-
-    background:none;
-
-    border:none;
-
-    color:white;
-
-    font-size:1.8rem;
-
-    cursor:pointer;
-
-}
-
-nav a{
-
-    transition:.3s ease;
-
-}
-
-nav a:hover{
-
-    color:var(--gold);
-
-    padding-left:5px;
-
+    border-top:1px solid rgba(212,175,55,.05);
 }
