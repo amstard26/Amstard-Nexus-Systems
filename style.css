@@ -1167,7 +1167,6 @@ z-index:1;
     margin-bottom:8px;
 
 }
-
 /* =======================================================
    RESPONSIVE
 ======================================================= */
@@ -1175,8 +1174,7 @@ z-index:1;
 @media(max-width:1200px){
 
     .hero h1{
-        font-size:2.8rem;
-        line-height:1.1;
+        font-size:5rem;
     }
 
     .why-right{
@@ -1199,75 +1197,43 @@ z-index:1;
     .about-section,
     .why-wrapper,
     .cta-content{
-
-        grid-template-columns:1fr;
-        display:grid;
-        gap:40px;
-        text-align:center;
-
-    padding-top:120px;
-
+        grid-template-columns:minmax(0, 1fr);
+        gap:60px;
     }
 
-.hero-content{
-
-    display:flex;
-
-    flex-direction:column;
-
-    align-items:center;
-
-}
-.hero-image{
-
-    width:100%;
-
-    max-width:350px;
-
-    margin:auto;
-
-}
-
     .hero{
-
         text-align:center;
-
     }
 
     .hero-description{
-
         margin:auto;
-
     }
 
     .hero-buttons{
-
         justify-content:center;
-
     }
 
     .hero-features{
-
         justify-content:center;
+    }
 
+    .hero-image{
+        width:100%;
+        max-width:500px;
     }
 
     .process-grid{
-
         grid-template-columns:1fr 1fr;
-
     }
 
     .footer-grid{
-
         grid-template-columns:1fr 1fr;
-
     }
 
 }
 
 /* ==========================
-   MOBILE NAVIGATION & LAYOUT
+   MOBILE NAVIGATION & PHONES
 ========================== */
 
 .menu-toggle{
@@ -1341,19 +1307,39 @@ nav a:hover{
     }
 
     .hero{
+        grid-template-columns:minmax(0, 1fr);
         text-align:center;
         min-height:auto;
-        padding-top:140px;
+        padding:130px 5% 80px;
         gap:40px;
+        width:100%;
+    }
+
+    .hero-content,
+    .hero-visual{
+        width:100%;
+        max-width:100%;
+    }
+
+    .hero-small{
+        letter-spacing:2px;
+        font-size:.75rem;
+        display:block;
     }
 
     .hero h1{
-        font-size:3.2rem;
+        font-size:2.7rem;
         line-height:1.1;
+        word-wrap:break-word;
     }
 
     .hero-tagline{
-        font-size:1.2rem;
+        font-size:1.15rem;
+    }
+
+    .hero-description{
+        font-size:.95rem;
+        max-width:100%;
     }
 
     .hero-buttons{
@@ -1379,14 +1365,32 @@ nav a:hover{
         justify-content:center;
     }
 
-    .section-header h2{
-        font-size:2.4rem;
+    .hero-image{
+        width:100%;
+        max-width:100%;
+        height:auto;
     }
 
+    .hero-visual::before{
+        width:280px;
+        height:280px;
+    }
+
+    .about-section,
+    .services-section,
+    .why-section,
+    .tech-section,
+    .process-section,
+    .projects-section,
+    .cta-section{
+        padding:80px 5%;
+    }
+
+    .section-header h2,
     .about-content h2,
     .why-left h2,
     .cta-left h2{
-        font-size:2.3rem;
+        font-size:2.2rem;
     }
 
     .why-left{
@@ -1401,7 +1405,7 @@ nav a:hover{
     .services-grid,
     .projects-grid,
     .process-grid{
-        grid-template-columns:1fr;
+        grid-template-columns:minmax(0, 1fr);
     }
 
     .tech-grid{
@@ -1417,8 +1421,12 @@ nav a:hover{
         justify-content:center;
     }
 
+    .footer{
+        padding:70px 5% 35px;
+    }
+
     .footer-grid{
-        grid-template-columns:1fr;
+        grid-template-columns:minmax(0, 1fr);
         text-align:center;
         gap:40px;
     }
@@ -1441,7 +1449,7 @@ nav a:hover{
 @media(max-width:576px){
 
     .hero h1{
-        font-size:2.2rem;
+        font-size:2.3rem;
     }
 
     .hero-tagline{
@@ -1449,14 +1457,15 @@ nav a:hover{
     }
 
     .section-header h2,
+    .about-content h2,
     .why-left h2,
     .cta-left h2{
-        font-size:2rem;
+        font-size:1.9rem;
     }
 
     .tech-grid,
     .why-right{
-        grid-template-columns:1fr;
+        grid-template-columns:minmax(0, 1fr);
     }
 
     .project-image-grid{
@@ -1469,6 +1478,20 @@ nav a:hover{
 
 }
 
+.why-section::after,
+.tech-section::after,
+.process-section::after,
+.projects-section::after{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(212,175,55,.08), transparent 70%);
+    filter:blur(40px);
+    z-index:0;
+}
+
 .services-section,
 .why-section,
 .tech-section,
@@ -1477,25 +1500,3 @@ nav a:hover{
     border-top:1px solid rgba(212,175,55,.05);
 }
 
-.about-section{
-
-    grid-template-columns:1fr;
-
-}
-@media(max-width:768px){
-
-body{
-
-overflow-x:hidden;
-
-}
-
-section{
-
-padding-left:5%;
-
-padding-right:5%;
-
-}
-
-}
